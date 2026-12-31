@@ -1,0 +1,81 @@
+FinPulse Chatbot — Verification & Demo Transcript
+Generated (UTC): 2026-12-31 07:21:22
+Data source    : financials.csv
+
+================================================================
+1. AUTOMATED UNIT TEST RESULTS
+================================================================
+test_cagr_accuracy (test_chatbot.TestFinancialChatbot.test_cagr_accuracy) ... ok
+test_comparison_ranking (test_chatbot.TestFinancialChatbot.test_comparison_ranking) ... ok
+test_dataset_coverage (test_chatbot.TestFinancialChatbot.test_dataset_coverage) ... ok
+test_forage_default_net_income_change (test_chatbot.TestFinancialChatbot.test_forage_default_net_income_change) ... ok
+test_forage_default_revenue_query (test_chatbot.TestFinancialChatbot.test_forage_default_revenue_query) ... ok
+test_multiturn_state_memory (test_chatbot.TestFinancialChatbot.test_multiturn_state_memory) ... ok
+test_profit_margin_accuracy (test_chatbot.TestFinancialChatbot.test_profit_margin_accuracy) ... ok
+test_reset_context (test_chatbot.TestFinancialChatbot.test_reset_context) ... ok
+test_unsupported_year_and_fallback (test_chatbot.TestFinancialChatbot.test_unsupported_year_and_fallback) ... ok
+test_year_followup_memory (test_chatbot.TestFinancialChatbot.test_year_followup_memory) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.145s
+
+OK
+
+================================================================
+2. INTERACTIVE QUERY TRANSCRIPT (INCLUDES STATE MEMORY)
+================================================================
+
+[1] User: What is the total revenue?
+Bot:
+Total Revenue (FY2025):
+  - Apple: $416,161M
+  - Microsoft: $281,724M
+  - Tesla: $94,827M
+
+[2] User: How has net income changed over the last year?
+Bot:
+Net Income Change (FY2024 -> FY2025):
+  - Apple: increased by +19.50% ($18,274M), from $93,736M to $112,010M.
+  - Microsoft: increased by +15.54% ($13,696M), from $88,136M to $101,832M.
+  - Tesla: decreased by -45.93% ($3,275M), from $7,130M to $3,855M.
+
+[3] User: What is Microsoft's revenue in 2025?
+Bot:
+Total Revenue (FY2025):
+  - Microsoft: $281,724M
+  YoY vs FY2024: +14.93%
+
+[4] User: What about net income?
+Bot:
+Net Income (FY2025):
+  - Microsoft: $101,832M
+  YoY vs FY2024: +15.54%
+
+[5] User: And in 2024?
+Bot:
+Net Income (FY2024):
+  - Microsoft: $88,136M
+  YoY vs FY2023: +21.80%
+
+[6] User: Compare Microsoft, Apple, and Tesla profit margin in 2025
+Bot:
+Profit Margin Comparison (FY2025, highest to lowest):
+  1. Microsoft: 36.15%
+  2. Apple: 26.92%
+  3. Tesla: 4.07%
+
+[7] User: What is Tesla's revenue CAGR from 2023 to 2025?
+Bot:
+Total Revenue CAGR (FY2023-FY2025):
+  - Tesla: -1.01 pp ($96,773M -> $94,827M)
+
+[8] User: Show Apple's balance sheet for 2024
+Bot:
+Balance Sheet Snapshot (FY2024):
+  - Apple: Assets $364,980M | Liabilities $308,030M | Equity $56,950M | Liabilities/Assets 84.40%
+
+[9] User: Tell me a joke about cats
+Bot:
+Sorry, I can only answer financial queries grounded in the loaded 10-K dataset for Apple, Microsoft, Tesla (2023-2025).
+Did you mean: "What is Tesla's operating cash flow in 2025?"?
+Type 'help' to see supported questions.
